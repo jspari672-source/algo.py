@@ -3,7 +3,9 @@
  "open": [],
  "history": [],
  "flags": {
-  "heartbeat": "2026-12-02-0"
+  "heartbeat": "2026-12-02-10",
+  "squareoff": "2026-12-02",
+  "evening": "2026-12-02"
  },
  "initialized": true
 }
