@@ -16,7 +16,7 @@
    "t1": 4585.849664976586,
    "t2": 4733.774497464878,
    "ts": "2026-12-16 00:00:00",
-   "last_ts": "2026-12-16 00:00:00",
+   "last_ts": "2026-12-17 00:00:00",
    "reason": "Uptrend + 10-din high breakout + volume surge, RSI 67",
    "data_sym": "LT.NS",
    "qty": 6,
@@ -32,9 +32,9 @@
   }
  ],
  "flags": {
-  "heartbeat": "2026-12-17-6",
-  "squareoff": "2026-12-16",
-  "evening": "2026-12-16"
+  "heartbeat": "2026-12-17-10",
+  "squareoff": "2026-12-17",
+  "evening": "2026-12-17"
  },
  "initialized": true
 }
