@@ -23,25 +23,6 @@
    "qty": 6,
    "prem": null,
    "t1_hit": false
-  },
-  {
-   "id": "CRYPTO|ETH-USD|SELL|2026-12-18 04:15:00",
-   "kind": "CRYPTO",
-   "symbol": "ETH-USD",
-   "group": "ETH-USD",
-   "side": "SELL",
-   "dir": -1,
-   "entry": 1472.010009765625,
-   "sl": 1483.2208888196624,
-   "t1": 1455.1936911845692,
-   "t2": 1443.9828121305318,
-   "ts": "2026-12-18 04:15:00",
-   "last_ts": "2026-12-18 04:15:00",
-   "reason": "EMA9 < EMA21 crossover, VWAP neeche, MACD-, RSI 43",
-   "data_sym": "ETH-USD",
-   "qty": null,
-   "prem": null,
-   "t1_hit": false
   }
  ],
  "history": [
@@ -49,10 +30,15 @@
    "id": "CRYPTO|ETH-USD|SELL|2026-12-14 14:30:00",
    "result": "T1 then breakeven",
    "at": "2026-12-15 12:20:09.258079"
+  },
+  {
+   "id": "CRYPTO|ETH-USD|SELL|2026-12-18 04:15:00",
+   "result": "T2",
+   "at": "2026-12-18 07:43:09.398701"
   }
  ],
  "flags": {
-  "heartbeat": "2026-12-18-2",
+  "heartbeat": "2026-12-18-3",
   "squareoff": "2026-12-17",
   "evening": "2026-12-17"
  },
