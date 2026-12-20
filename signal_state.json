@@ -2,7 +2,8 @@
  "sent": [
   "CRYPTO|ETH-USD|SELL|2026-12-14 14:30:00",
   "SWING|LT.NS|BUY|2026-12-16 00:00:00",
-  "CRYPTO|ETH-USD|SELL|2026-12-18 04:15:00"
+  "CRYPTO|ETH-USD|SELL|2026-12-18 04:15:00",
+  "CRYPTO|ETH-USD|SELL|2026-12-20 19:45:00"
  ],
  "open": [
   {
@@ -23,6 +24,25 @@
    "qty": 6,
    "prem": null,
    "t1_hit": false
+  },
+  {
+   "id": "CRYPTO|ETH-USD|SELL|2026-12-20 19:45:00",
+   "kind": "CRYPTO",
+   "symbol": "ETH-USD",
+   "group": "ETH-USD",
+   "side": "SELL",
+   "dir": -1,
+   "entry": 1537.43994140625,
+   "sl": 1550.2744417436274,
+   "t1": 1518.1881909001838,
+   "t2": 1505.3536905628066,
+   "ts": "2026-12-20 19:45:00",
+   "last_ts": "2026-12-20 19:45:00",
+   "reason": "EMA9 < EMA21 crossover, VWAP neeche, MACD-, RSI 37",
+   "data_sym": "ETH-USD",
+   "qty": null,
+   "prem": null,
+   "t1_hit": false
   }
  ],
  "history": [
@@ -38,7 +58,7 @@
   }
  ],
  "flags": {
-  "heartbeat": "2026-12-20-6",
+  "heartbeat": "2026-12-20-10",
   "squareoff": "2026-12-18",
   "evening": "2026-12-18"
  },
