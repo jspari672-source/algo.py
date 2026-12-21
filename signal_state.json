@@ -26,44 +26,6 @@
    "qty": 6,
    "prem": null,
    "t1_hit": false
-  },
-  {
-   "id": "CRYPTO|BTC-USD|SELL|2026-12-21 03:00:00",
-   "kind": "CRYPTO",
-   "symbol": "BTC-USD",
-   "group": "BTC-USD",
-   "side": "SELL",
-   "dir": -1,
-   "entry": 46286.5,
-   "sl": 46532.180486656995,
-   "t1": 45917.979270014504,
-   "t2": 45672.29878335751,
-   "ts": "2026-12-21 03:00:00",
-   "last_ts": "2026-12-21 03:00:00",
-   "reason": "EMA9 < EMA21 crossover, VWAP neeche, MACD-, RSI 34",
-   "data_sym": "BTC-USD",
-   "qty": null,
-   "prem": null,
-   "t1_hit": false
-  },
-  {
-   "id": "CRYPTO|ETH-USD|SELL|2026-12-21 03:00:00",
-   "kind": "CRYPTO",
-   "symbol": "ETH-USD",
-   "group": "ETH-USD",
-   "side": "SELL",
-   "dir": -1,
-   "entry": 1535.3699951171875,
-   "sl": 1545.6931102851559,
-   "t1": 1519.8853223652347,
-   "t2": 1509.5622071972664,
-   "ts": "2026-12-21 03:00:00",
-   "last_ts": "2026-12-21 03:00:00",
-   "reason": "EMA9 < EMA21 crossover, VWAP neeche, MACD-, RSI 37",
-   "data_sym": "ETH-USD",
-   "qty": null,
-   "prem": null,
-   "t1_hit": false
   }
  ],
  "history": [
@@ -81,10 +43,20 @@
    "id": "CRYPTO|ETH-USD|SELL|2026-12-20 19:45:00",
    "result": "SL",
    "at": "2026-12-21 00:22:06.336094"
+  },
+  {
+   "id": "CRYPTO|BTC-USD|SELL|2026-12-21 03:00:00",
+   "result": "T1 then breakeven",
+   "at": "2026-12-21 06:29:01.210473"
+  },
+  {
+   "id": "CRYPTO|ETH-USD|SELL|2026-12-21 03:00:00",
+   "result": "T1 then breakeven",
+   "at": "2026-12-21 06:29:02.576612"
   }
  ],
  "flags": {
-  "heartbeat": "2026-12-21-1",
+  "heartbeat": "2026-12-21-3",
   "squareoff": "2026-12-18",
   "evening": "2026-12-18"
  },
