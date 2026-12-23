@@ -5,7 +5,8 @@
   "CRYPTO|ETH-USD|SELL|2026-12-18 04:15:00",
   "CRYPTO|ETH-USD|SELL|2026-12-20 19:45:00",
   "CRYPTO|BTC-USD|SELL|2026-12-21 03:00:00",
-  "CRYPTO|ETH-USD|SELL|2026-12-21 03:00:00"
+  "CRYPTO|ETH-USD|SELL|2026-12-21 03:00:00",
+  "CRYPTO|ETH-USD|SELL|2026-12-23 14:45:00"
  ],
  "open": [
   {
@@ -24,6 +25,25 @@
    "reason": "Uptrend + 10-din high breakout + volume surge, RSI 67",
    "data_sym": "LT.NS",
    "qty": 6,
+   "prem": null,
+   "t1_hit": false
+  },
+  {
+   "id": "CRYPTO|ETH-USD|SELL|2026-12-23 14:45:00",
+   "kind": "CRYPTO",
+   "symbol": "ETH-USD",
+   "group": "ETH-USD",
+   "side": "SELL",
+   "dir": -1,
+   "entry": 1518.0699462890625,
+   "sl": 1527.1149562218548,
+   "t1": 1504.5024313898741,
+   "t2": 1495.4574214570819,
+   "ts": "2026-12-23 14:45:00",
+   "last_ts": "2026-12-23 14:45:00",
+   "reason": "EMA9 < EMA21 crossover, VWAP neeche, MACD-, RSI 46",
+   "data_sym": "ETH-USD",
+   "qty": null,
    "prem": null,
    "t1_hit": false
   }
@@ -56,8 +76,8 @@
   }
  ],
  "flags": {
-  "heartbeat": "2026-12-23-4",
-  "squareoff": "2026-12-22",
+  "heartbeat": "2026-12-23-7",
+  "squareoff": "2026-12-23",
   "evening": "2026-12-22"
  },
  "initialized": true
