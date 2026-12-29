@@ -8,27 +8,7 @@
   "CRYPTO|ETH-USD|SELL|2026-12-21 03:00:00",
   "CRYPTO|ETH-USD|SELL|2026-12-23 14:45:00"
  ],
- "open": [
-  {
-   "id": "SWING|LT.NS|BUY|2026-12-16 00:00:00",
-   "kind": "SWING",
-   "symbol": "LT.NS",
-   "group": "LT.NS",
-   "side": "BUY",
-   "dir": 1,
-   "entry": 4290.0,
-   "sl": 4142.075167511707,
-   "t1": 4585.849664976586,
-   "t2": 4733.774497464878,
-   "ts": "2026-12-16 00:00:00",
-   "last_ts": "2026-12-24 00:00:00",
-   "reason": "Uptrend + 10-din high breakout + volume surge, RSI 67",
-   "data_sym": "LT.NS",
-   "qty": 6,
-   "prem": null,
-   "t1_hit": false
-  }
- ],
+ "open": [],
  "history": [
   {
    "id": "CRYPTO|ETH-USD|SELL|2026-12-14 14:30:00",
@@ -59,12 +39,17 @@
    "id": "CRYPTO|ETH-USD|SELL|2026-12-23 14:45:00",
    "result": "T2",
    "at": "2026-12-23 22:22:20.716286"
+  },
+  {
+   "id": "SWING|LT.NS|BUY|2026-12-16 00:00:00",
+   "result": "trend exit",
+   "at": "2026-12-29 16:47:58.247858"
   }
  ],
  "flags": {
-  "heartbeat": "2026-12-29-4",
-  "squareoff": "2026-12-28",
-  "evening": "2026-12-25"
+  "heartbeat": "2026-12-29-8",
+  "squareoff": "2026-12-29",
+  "evening": "2026-12-29"
  },
  "initialized": true
 }
