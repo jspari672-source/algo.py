@@ -10,51 +10,7 @@
   "INTRADAY|SBIN.NS|BUY|2026-12-31 13:15:00",
   "OPTION|BANKNIFTY 62700 CE|BUY|2026-12-31 13:15:00"
  ],
- "open": [
-  {
-   "id": "INTRADAY|SBIN.NS|BUY|2026-12-31 13:15:00",
-   "kind": "INTRADAY",
-   "symbol": "SBIN.NS",
-   "group": "SBIN.NS",
-   "side": "BUY",
-   "dir": 1,
-   "entry": 1078.5,
-   "sl": 1073.1750415676079,
-   "t1": 1086.4874376485882,
-   "t2": 1091.8123960809805,
-   "ts": "2026-12-31 13:15:00",
-   "last_ts": "2026-12-31 13:15:00",
-   "reason": "EMA9 > EMA21 crossover, VWAP upar, MACD+, RSI 56",
-   "data_sym": "SBIN.NS",
-   "qty": 92,
-   "prem": null,
-   "t1_hit": false
-  },
-  {
-   "id": "OPTION|BANKNIFTY 62700 CE|BUY|2026-12-31 13:15:00",
-   "kind": "OPTION",
-   "symbol": "BANKNIFTY 62700 CE",
-   "group": "BANKNIFTY-CE",
-   "side": "BUY",
-   "dir": 1,
-   "entry": 62685.3515625,
-   "sl": 62445.44466143855,
-   "t1": 63045.211914092164,
-   "t2": 63285.11881515361,
-   "ts": "2026-12-31 13:15:00",
-   "last_ts": "2026-12-31 13:15:00",
-   "reason": "EMA9 > EMA21 crossover, VWAP upar, MACD+, RSI 56",
-   "data_sym": "^NSEBANK",
-   "qty": null,
-   "prem": {
-    "entry": 491.20878719598477,
-    "sl": 343.8461510371893,
-    "t1": 736.8131807939772,
-    "t2": 982.4175743919695
-   },
-   "t1_hit": false
-  }
- ],
+ "open": [],
  "history": [
   {
    "id": "CRYPTO|ETH-USD|SELL|2026-12-14 14:30:00",
@@ -90,12 +46,22 @@
    "id": "SWING|LT.NS|BUY|2026-12-16 00:00:00",
    "result": "trend exit",
    "at": "2026-12-29 16:47:58.247858"
+  },
+  {
+   "id": "INTRADAY|SBIN.NS|BUY|2026-12-31 13:15:00",
+   "result": "squareoff",
+   "at": "2026-12-31 21:47:33.075428"
+  },
+  {
+   "id": "OPTION|BANKNIFTY 62700 CE|BUY|2026-12-31 13:15:00",
+   "result": "squareoff",
+   "at": "2026-12-31 21:47:33.791332"
   }
  ],
  "flags": {
-  "heartbeat": "2026-12-31-6",
-  "squareoff": "2026-12-30",
-  "evening": "2026-12-30"
+  "heartbeat": "2026-12-31-10",
+  "squareoff": "2026-12-31",
+  "evening": "2026-12-31"
  },
  "initialized": true
 }
