@@ -59,8 +59,8 @@
   }
  ],
  "flags": {
-  "heartbeat": "2027-01-01-3",
-  "squareoff": "2026-12-31",
+  "heartbeat": "2027-01-01-7",
+  "squareoff": "2027-01-01",
   "evening": "2026-12-31"
  },
  "initialized": true
